@@ -1,0 +1,2 @@
+# EffectCategoryCustomizer
+エフェクトのカテゴリを自由に設定できるYMM4プラグイン
