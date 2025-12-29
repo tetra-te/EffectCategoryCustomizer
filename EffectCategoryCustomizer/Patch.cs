@@ -197,10 +197,7 @@ namespace EffectCategoryCustomizer
 
                 var result = item.Key + "=" + valueResult;
 
-                if (result != "")
-                {
-                    yield return result;
-                }
+                yield return result;
             }
         }
 
@@ -225,6 +222,12 @@ namespace EffectCategoryCustomizer
                 }
 
                 var values = splitedInHalf[1];
+
+                if (string.IsNullOrWhiteSpace(values))
+                {
+                    result[key] = [];
+                    continue;
+                }
 
                 var splited = values.Split(',');
 
